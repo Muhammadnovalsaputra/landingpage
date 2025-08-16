@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: "Montserrat", sans-serif;
+}
+.nav-link .active{
+    color:rgb(175, 175, 175);
+}
+
+
+.bg-vidio{
+    position: absolute;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    z-index: -1;
+}
+
+
+.nav-link:hover{
+    background-color:rgb(118, 116, 19);
+    color: rgb(255, 251, 1);
+    border-radius: 10px;
+    margin: 2px;
+
+}
+.landing-page{
+   position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: left;
+    padding: 70px 20px;
+    width: 90%;
+    margin-bottom: 20px;
+    
+}
+
+.landing-page-h2{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px; /* kecil */
+    color: rgba(255, 255, 255, 0.954);
+    max-width: none;
+}
+h1{
+     font-size: clamp(3rem, 10vw, 10rem);
+     font-weight: 800;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    line-height: 0.9; 
+    letter-spacing: -2px;
+    
+}
